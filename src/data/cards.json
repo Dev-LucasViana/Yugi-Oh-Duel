@@ -1,0 +1,529 @@
+{
+  "meta": {
+    "title": "Yugi-Oh! HTML Duel (Simplificado)",
+    "version": "1.0.0",
+    "uses_assets_from": "js-yugioh-assets-main/src/assets",
+    "note": "Este \u00e9 um jogo simplificado (normal summon, atacar, magia simples, LP)."
+  },
+  "cards": [
+    {
+      "id": "DRG-001",
+      "name": "Blue Flame Dragon",
+      "type": "monster",
+      "atk": 1800,
+      "def": 1200,
+      "img": "src/assets/icons/dragon.png"
+    },
+    {
+      "id": "DRG-002",
+      "name": "Azure Sky Dragon",
+      "type": "monster",
+      "atk": 1600,
+      "def": 1400,
+      "img": "src/assets/icons/dragon.png"
+    },
+    {
+      "id": "DRG-003",
+      "name": "Crimson Wyrm",
+      "type": "monster",
+      "atk": 1500,
+      "def": 1500,
+      "img": "src/assets/icons/dragon.png"
+    },
+    {
+      "id": "MAG-001",
+      "name": "Apprentice Magician",
+      "type": "monster",
+      "atk": 1200,
+      "def": 1600,
+      "img": "src/assets/icons/magician.png"
+    },
+    {
+      "id": "MAG-002",
+      "name": "Arcane Sorcerer",
+      "type": "monster",
+      "atk": 1700,
+      "def": 1300,
+      "img": "src/assets/icons/magician.png"
+    },
+    {
+      "id": "EXO-001",
+      "name": "Exodia Fragment",
+      "type": "monster",
+      "atk": 1000,
+      "def": 1000,
+      "img": "src/assets/icons/exodia.png"
+    },
+    {
+      "id": "EXO-002",
+      "name": "Forbidden Guardian",
+      "type": "monster",
+      "atk": 2000,
+      "def": 0,
+      "img": "src/assets/icons/exodia.png"
+    },
+    {
+      "id": "MIL-001",
+      "name": "Millennium Spirit",
+      "type": "monster",
+      "atk": 1300,
+      "def": 1700,
+      "img": "src/assets/icons/millenium.png"
+    },
+    {
+      "id": "MIL-002",
+      "name": "Relic Keeper",
+      "type": "monster",
+      "atk": 1400,
+      "def": 1600,
+      "img": "src/assets/icons/millenium2.png"
+    },
+    {
+      "id": "EYE-001",
+      "name": "Eye of Truth",
+      "type": "spell",
+      "effect": "Draw 2 cards.",
+      "img": "src/assets/icons/eye.jpg"
+    },
+    {
+      "id": "EYE-002",
+      "name": "Eye Beam",
+      "type": "spell",
+      "effect": "Target monster gains +500 ATK this turn.",
+      "img": "src/assets/icons/eye.jpg"
+    },
+    {
+      "id": "EYE-003",
+      "name": "Third Eye Shield",
+      "type": "spell",
+      "effect": "Target monster gains +500 DEF this turn.",
+      "img": "src/assets/icons/eye.jpg"
+    }
+  ],
+  "decks": {
+    "player": [
+      {
+        "id": "DRG-001",
+        "name": "Blue Flame Dragon",
+        "type": "monster",
+        "atk": 1800,
+        "def": 1200,
+        "img": "src/assets/icons/dragon.png",
+        "uid": "P1-1"
+      },
+      {
+        "id": "DRG-002",
+        "name": "Azure Sky Dragon",
+        "type": "monster",
+        "atk": 1600,
+        "def": 1400,
+        "img": "src/assets/icons/dragon.png",
+        "uid": "P1-2"
+      },
+      {
+        "id": "DRG-003",
+        "name": "Crimson Wyrm",
+        "type": "monster",
+        "atk": 1500,
+        "def": 1500,
+        "img": "src/assets/icons/dragon.png",
+        "uid": "P1-3"
+      },
+      {
+        "id": "MAG-001",
+        "name": "Apprentice Magician",
+        "type": "monster",
+        "atk": 1200,
+        "def": 1600,
+        "img": "src/assets/icons/magician.png",
+        "uid": "P1-4"
+      },
+      {
+        "id": "MAG-002",
+        "name": "Arcane Sorcerer",
+        "type": "monster",
+        "atk": 1700,
+        "def": 1300,
+        "img": "src/assets/icons/magician.png",
+        "uid": "P1-5"
+      },
+      {
+        "id": "EXO-001",
+        "name": "Exodia Fragment",
+        "type": "monster",
+        "atk": 1000,
+        "def": 1000,
+        "img": "src/assets/icons/exodia.png",
+        "uid": "P1-6"
+      },
+      {
+        "id": "EXO-002",
+        "name": "Forbidden Guardian",
+        "type": "monster",
+        "atk": 2000,
+        "def": 0,
+        "img": "src/assets/icons/exodia.png",
+        "uid": "P1-7"
+      },
+      {
+        "id": "MIL-001",
+        "name": "Millennium Spirit",
+        "type": "monster",
+        "atk": 1300,
+        "def": 1700,
+        "img": "src/assets/icons/millenium.png",
+        "uid": "P1-8"
+      },
+      {
+        "id": "MIL-002",
+        "name": "Relic Keeper",
+        "type": "monster",
+        "atk": 1400,
+        "def": 1600,
+        "img": "src/assets/icons/millenium2.png",
+        "uid": "P1-9"
+      },
+      {
+        "id": "EYE-001",
+        "name": "Eye of Truth",
+        "type": "spell",
+        "effect": "Draw 2 cards.",
+        "img": "src/assets/icons/eye.jpg",
+        "uid": "P1-10"
+      },
+      {
+        "id": "EYE-002",
+        "name": "Eye Beam",
+        "type": "spell",
+        "effect": "Target monster gains +500 ATK this turn.",
+        "img": "src/assets/icons/eye.jpg",
+        "uid": "P1-11"
+      },
+      {
+        "id": "EYE-003",
+        "name": "Third Eye Shield",
+        "type": "spell",
+        "effect": "Target monster gains +500 DEF this turn.",
+        "img": "src/assets/icons/eye.jpg",
+        "uid": "P1-12"
+      },
+      {
+        "id": "DRG-001",
+        "name": "Blue Flame Dragon",
+        "type": "monster",
+        "atk": 1800,
+        "def": 1200,
+        "img": "src/assets/icons/dragon.png",
+        "uid": "P1-13"
+      },
+      {
+        "id": "DRG-002",
+        "name": "Azure Sky Dragon",
+        "type": "monster",
+        "atk": 1600,
+        "def": 1400,
+        "img": "src/assets/icons/dragon.png",
+        "uid": "P1-14"
+      },
+      {
+        "id": "DRG-003",
+        "name": "Crimson Wyrm",
+        "type": "monster",
+        "atk": 1500,
+        "def": 1500,
+        "img": "src/assets/icons/dragon.png",
+        "uid": "P1-15"
+      },
+      {
+        "id": "MAG-001",
+        "name": "Apprentice Magician",
+        "type": "monster",
+        "atk": 1200,
+        "def": 1600,
+        "img": "src/assets/icons/magician.png",
+        "uid": "P1-16"
+      },
+      {
+        "id": "MAG-002",
+        "name": "Arcane Sorcerer",
+        "type": "monster",
+        "atk": 1700,
+        "def": 1300,
+        "img": "src/assets/icons/magician.png",
+        "uid": "P1-17"
+      },
+      {
+        "id": "EXO-001",
+        "name": "Exodia Fragment",
+        "type": "monster",
+        "atk": 1000,
+        "def": 1000,
+        "img": "src/assets/icons/exodia.png",
+        "uid": "P1-18"
+      },
+      {
+        "id": "EXO-002",
+        "name": "Forbidden Guardian",
+        "type": "monster",
+        "atk": 2000,
+        "def": 0,
+        "img": "src/assets/icons/exodia.png",
+        "uid": "P1-19"
+      },
+      {
+        "id": "MIL-001",
+        "name": "Millennium Spirit",
+        "type": "monster",
+        "atk": 1300,
+        "def": 1700,
+        "img": "src/assets/icons/millenium.png",
+        "uid": "P1-20"
+      },
+      {
+        "id": "MIL-002",
+        "name": "Relic Keeper",
+        "type": "monster",
+        "atk": 1400,
+        "def": 1600,
+        "img": "src/assets/icons/millenium2.png",
+        "uid": "P1-21"
+      },
+      {
+        "id": "EYE-001",
+        "name": "Eye of Truth",
+        "type": "spell",
+        "effect": "Draw 2 cards.",
+        "img": "src/assets/icons/eye.jpg",
+        "uid": "P1-22"
+      },
+      {
+        "id": "EYE-002",
+        "name": "Eye Beam",
+        "type": "spell",
+        "effect": "Target monster gains +500 ATK this turn.",
+        "img": "src/assets/icons/eye.jpg",
+        "uid": "P1-23"
+      },
+      {
+        "id": "EYE-003",
+        "name": "Third Eye Shield",
+        "type": "spell",
+        "effect": "Target monster gains +500 DEF this turn.",
+        "img": "src/assets/icons/eye.jpg",
+        "uid": "P1-24"
+      }
+    ],
+    "opponent": [
+      {
+        "id": "DRG-001",
+        "name": "Blue Flame Dragon",
+        "type": "monster",
+        "atk": 1800,
+        "def": 1200,
+        "img": "src/assets/icons/dragon.png",
+        "uid": "P2-1"
+      },
+      {
+        "id": "DRG-002",
+        "name": "Azure Sky Dragon",
+        "type": "monster",
+        "atk": 1600,
+        "def": 1400,
+        "img": "src/assets/icons/dragon.png",
+        "uid": "P2-2"
+      },
+      {
+        "id": "DRG-003",
+        "name": "Crimson Wyrm",
+        "type": "monster",
+        "atk": 1500,
+        "def": 1500,
+        "img": "src/assets/icons/dragon.png",
+        "uid": "P2-3"
+      },
+      {
+        "id": "MAG-001",
+        "name": "Apprentice Magician",
+        "type": "monster",
+        "atk": 1200,
+        "def": 1600,
+        "img": "src/assets/icons/magician.png",
+        "uid": "P2-4"
+      },
+      {
+        "id": "MAG-002",
+        "name": "Arcane Sorcerer",
+        "type": "monster",
+        "atk": 1700,
+        "def": 1300,
+        "img": "src/assets/icons/magician.png",
+        "uid": "P2-5"
+      },
+      {
+        "id": "EXO-001",
+        "name": "Exodia Fragment",
+        "type": "monster",
+        "atk": 1000,
+        "def": 1000,
+        "img": "src/assets/icons/exodia.png",
+        "uid": "P2-6"
+      },
+      {
+        "id": "EXO-002",
+        "name": "Forbidden Guardian",
+        "type": "monster",
+        "atk": 2000,
+        "def": 0,
+        "img": "src/assets/icons/exodia.png",
+        "uid": "P2-7"
+      },
+      {
+        "id": "MIL-001",
+        "name": "Millennium Spirit",
+        "type": "monster",
+        "atk": 1300,
+        "def": 1700,
+        "img": "src/assets/icons/millenium.png",
+        "uid": "P2-8"
+      },
+      {
+        "id": "MIL-002",
+        "name": "Relic Keeper",
+        "type": "monster",
+        "atk": 1400,
+        "def": 1600,
+        "img": "src/assets/icons/millenium2.png",
+        "uid": "P2-9"
+      },
+      {
+        "id": "EYE-001",
+        "name": "Eye of Truth",
+        "type": "spell",
+        "effect": "Draw 2 cards.",
+        "img": "src/assets/icons/eye.jpg",
+        "uid": "P2-10"
+      },
+      {
+        "id": "EYE-002",
+        "name": "Eye Beam",
+        "type": "spell",
+        "effect": "Target monster gains +500 ATK this turn.",
+        "img": "src/assets/icons/eye.jpg",
+        "uid": "P2-11"
+      },
+      {
+        "id": "EYE-003",
+        "name": "Third Eye Shield",
+        "type": "spell",
+        "effect": "Target monster gains +500 DEF this turn.",
+        "img": "src/assets/icons/eye.jpg",
+        "uid": "P2-12"
+      },
+      {
+        "id": "DRG-001",
+        "name": "Blue Flame Dragon",
+        "type": "monster",
+        "atk": 1800,
+        "def": 1200,
+        "img": "src/assets/icons/dragon.png",
+        "uid": "P2-13"
+      },
+      {
+        "id": "DRG-002",
+        "name": "Azure Sky Dragon",
+        "type": "monster",
+        "atk": 1600,
+        "def": 1400,
+        "img": "src/assets/icons/dragon.png",
+        "uid": "P2-14"
+      },
+      {
+        "id": "DRG-003",
+        "name": "Crimson Wyrm",
+        "type": "monster",
+        "atk": 1500,
+        "def": 1500,
+        "img": "src/assets/icons/dragon.png",
+        "uid": "P2-15"
+      },
+      {
+        "id": "MAG-001",
+        "name": "Apprentice Magician",
+        "type": "monster",
+        "atk": 1200,
+        "def": 1600,
+        "img": "src/assets/icons/magician.png",
+        "uid": "P2-16"
+      },
+      {
+        "id": "MAG-002",
+        "name": "Arcane Sorcerer",
+        "type": "monster",
+        "atk": 1700,
+        "def": 1300,
+        "img": "src/assets/icons/magician.png",
+        "uid": "P2-17"
+      },
+      {
+        "id": "EXO-001",
+        "name": "Exodia Fragment",
+        "type": "monster",
+        "atk": 1000,
+        "def": 1000,
+        "img": "src/assets/icons/exodia.png",
+        "uid": "P2-18"
+      },
+      {
+        "id": "EXO-002",
+        "name": "Forbidden Guardian",
+        "type": "monster",
+        "atk": 2000,
+        "def": 0,
+        "img": "src/assets/icons/exodia.png",
+        "uid": "P2-19"
+      },
+      {
+        "id": "MIL-001",
+        "name": "Millennium Spirit",
+        "type": "monster",
+        "atk": 1300,
+        "def": 1700,
+        "img": "src/assets/icons/millenium.png",
+        "uid": "P2-20"
+      },
+      {
+        "id": "MIL-002",
+        "name": "Relic Keeper",
+        "type": "monster",
+        "atk": 1400,
+        "def": 1600,
+        "img": "src/assets/icons/millenium2.png",
+        "uid": "P2-21"
+      },
+      {
+        "id": "EYE-001",
+        "name": "Eye of Truth",
+        "type": "spell",
+        "effect": "Draw 2 cards.",
+        "img": "src/assets/icons/eye.jpg",
+        "uid": "P2-22"
+      },
+      {
+        "id": "EYE-002",
+        "name": "Eye Beam",
+        "type": "spell",
+        "effect": "Target monster gains +500 ATK this turn.",
+        "img": "src/assets/icons/eye.jpg",
+        "uid": "P2-23"
+      },
+      {
+        "id": "EYE-003",
+        "name": "Third Eye Shield",
+        "type": "spell",
+        "effect": "Target monster gains +500 DEF this turn.",
+        "img": "src/assets/icons/eye.jpg",
+        "uid": "P2-24"
+      }
+    ]
+  }
+}

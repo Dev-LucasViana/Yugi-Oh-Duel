@@ -1,0 +1,197 @@
+:root {
+  --bg-frame: url("src/assets/rpg/wood-frame-dark.png");
+  --panel: url("src/assets/rpg/panel-golden.png");
+  --card-back: url("src/assets/icons/card-back.png");
+  --card-front: url("src/assets/icons/card-front.png");
+}
+body {
+  cursor: url("src/assets/cursor/yugicursor.png"), auto;
+  background: #0b0d10;
+  overflow: hidden;
+}
+#video-bg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  filter: brightness(0.25);
+}
+.app {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  color: #fff;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  background-image: var(--bg-frame);
+  background-size: cover;
+  border-bottom: 2px solid #c9a227;
+}
+header img.logo {
+  width: 36px;
+  height: 36px;
+}
+.title {
+  font-family: system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+.board {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 12px;
+  padding: 12px;
+}
+.zone-row {
+  display: grid;
+  grid-template-columns: 180px 1fr 280px;
+  gap: 12px;
+}
+.side-panel {
+  background-image: var(--panel);
+  background-size: cover;
+  border: 2px solid #c9a227;
+  border-radius: 10px;
+  padding: 8px;
+}
+.field {
+  background: rgba(15, 25, 15, 0.65) url("src/assets/rpg/panel-emerald.png");
+  background-size: cover;
+  border-radius: 10px;
+  padding: 8px;
+  display: grid;
+  grid-template-rows: 110px 110px;
+  gap: 8px;
+  border: 2px solid #2f7343;
+}
+.zones {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+.zone {
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px dashed rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  min-height: 110px;
+}
+.hand {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 6px;
+  overflow-x: auto;
+}
+.card {
+  width: 80px;
+  height: 110px;
+  perspective: 600px;
+  position: relative;
+  flex: 0 0 auto;
+}
+.card-inner {
+  position: absolute;
+  inset: 0;
+  transition: transform 0.3s ease;
+  transform-style: preserve-3d;
+}
+.card:hover .card-inner {
+  transform: translateY(-4px);
+}
+.card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 8px;
+  border: 2px solid #c9a227;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 10px;
+  padding: 2px;
+}
+.card-front {
+  background: #ffe7b0 url("src/assets/rpg/paper-texture-2.png");
+  background-size: cover;
+}
+.card-back {
+  background: #111 url("src/assets/icons/card-back.png") center/cover no-repeat;
+  transform: rotateY(180deg);
+}
+.stats {
+  position: absolute;
+  bottom: 2px;
+  left: 2px;
+  right: 2px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+}
+.lp {
+  font-size: 20px;
+  font-weight: 900;
+  text-shadow: 0 1px 3px #000;
+  margin-bottom: 6px;
+}
+.controls button {
+  margin: 4px 0;
+  width: 100%;
+}
+.btn {
+  border: 2px solid #c9a227;
+  background: rgba(0, 0, 0, 0.5);
+  color: #ffd15a;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.btn:hover {
+  filter: brightness(1.15);
+}
+footer {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  border-top: 2px solid #c9a227;
+  background: rgba(0, 0, 0, 0.35);
+}
+.gallery {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.92);
+  padding: 24px;
+  overflow: auto;
+  z-index: 10;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+}
+.gallery figure {
+  border: 1px solid #333;
+  padding: 8px;
+  border-radius: 10px;
+  background: #0f1013;
+}
+.hidden {
+  display: none !important;
+}

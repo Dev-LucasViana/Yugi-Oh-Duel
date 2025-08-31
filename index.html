@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yugi-Oh! Duel</title>
+    <link rel="icon" href="src/assets/favicon/Favicon.ico" />
+    <link rel="stylesheet" href="src/styles/reset.css" />
+    <link rel="stylesheet" href="src/styles/containers_and_frames.css" />
+    <link rel="stylesheet" href="src/styles/buttons.css" />
+    <link rel="stylesheet" href="src/styles/main.css" />
+  </head>
+  <body>
+    <video
+      id="video-bg"
+      autoplay
+      muted
+      loop
+      playsinline
+      src="src/assets/video/yugi.mp4"
+    ></video>
+    <audio id="bgm" src="src/assets/audios/egyptian_duel.mp3" loop></audio>
+    <audio id="sfx-win" src="src/assets/audios/win.wav"></audio>
+    <audio id="sfx-lose" src="src/assets/audios/lose.wav"></audio>
+
+    <div class="app">
+      <header>
+        <img class="logo" src="src/assets/icons/millenium2.png" alt="logo" />
+        <div>
+          <div class="title">Yugi-Oh! Duel</div>
+        </div>
+        <div style="margin-left: auto" class="controls">
+          <button class="btn" id="btn-start">▶ Iniciar / Pausar BGM</button>
+          <button id="btn-gallery"></button>
+        </div>
+      </header>
+
+      <main class="board">
+        <!-- Oponente -->
+        <section class="zone-row" id="opponent-area">
+          <div class="side-panel">
+            <div class="lp">LP Oponente: <span id="lp-op">4000</span></div>
+            <div class="controls">
+              <button class="btn" id="btn-op-draw">Compra (CPU)</button>
+            </div>
+          </div>
+          <div class="field">
+            <div class="zones" id="op-monsters"></div>
+            <div class="zones" id="op-spells"></div>
+          </div>
+          <div class="side-panel">
+            <div>Deck CPU: <span id="op-deck-count">0</span></div>
+            <div>Mão CPU: <span id="op-hand-count">0</span></div>
+          </div>
+        </section>
+
+        <!-- Jogador -->
+        <section class="zone-row" id="player-area">
+          <div class="side-panel">
+            <div class="lp">Seus LP: <span id="lp-me">4000</span></div>
+            <div class="controls">
+              <button class="btn" id="btn-draw">🃏 Comprar</button>
+              <button class="btn" id="btn-summon" disabled>⚔️ Invocar</button>
+              <button class="btn" id="btn-attack" disabled>🗡️ Atacar</button>
+              <button class="btn" id="btn-cast" disabled>
+                ✨ Conjurar Magia
+              </button>
+              <button class="btn" id="btn-end">⏭️ Fim do Turno</button>
+            </div>
+          </div>
+          <div class="field">
+            <div class="zones" id="me-monsters"></div>
+            <div class="zones" id="me-spells"></div>
+          </div>
+          <div class="side-panel">
+            <div>Seu Deck: <span id="me-deck-count">0</span></div>
+            <div>Sua Mão: <span id="me-hand-count">0</span></div>
+            <div class="hand" id="hand"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="gallery hidden" id="gallery">
+      <button class="btn" id="btn-close-gallery">Fechar</button>
+      <h2>Assets Gallery</h2>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </div>
+
+    <script src="src/scripts/engine.js"></script>
+    <script src="src/scripts/game.js"></script>
+  </body>
+</html>
